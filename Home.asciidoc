@@ -1,13 +1,1 @@
-Welcome to the push-pop wiki!
-
-file:///home/nabil/Pictures/Screenshot%20from%202020-05-13%2012-01-55.png
-
-file:///home/nabil/Pictures/Screenshot%20from%202020-05-13%2012-01-55.png
-
-file:///home/nabil/Pictures/Screenshot%20from%202020-05-13%2012-01-55.png
-
-[[file:///home/nabil/Pictures/Screenshot%20from%202020-05-13%2012-01-55.png|alt=some]]
-
-file:/home/nabil/Pictures/Selection_001.png
-
-image::file:///home/nabil/Pictures/Selection_001.png[sasa]
+Nothing yet!!!
